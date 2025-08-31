@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NoteKeeper - Quick Start</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        .code { background: #f5f5f5; padding: 10px; border-radius: 5px; margin: 10px 0; }
+        .success { color: #28a745; }
+        .warning { color: #ffc107; }
+        .error { color: #dc3545; }
+    </style>
+</head>
+<body>
+    <h1>🚀 NoteKeeper Quick Start</h1>
+    
+    <h2>Prerequisites Check</h2>
+    <ul>
+        <li>Java 17+ installed ✓</li>
+        <li>Maven installed ✓</li>
+        <li>Modern web browser ✓</li>
+    </ul>
+    
+    <h2>Quick Start (Recommended)</h2>
+    <div class="code">
+        <strong>Linux/Mac:</strong><br>
+        ./start.sh
+    </div>
+    
+    <h2>Manual Start</h2>
+    
+    <h3>1. Start Backend</h3>
+    <div class="code">
+        cd notekeeper-backend<br>
+        mvn spring-boot:run
+    </div>
+    <p>Backend will run on: <a href="http://localhost:8080">http://localhost:8080</a></p>
+    
+    <h3>2. Start Frontend (New Terminal)</h3>
+    <div class="code">
+        cd notekeeper-frontend<br>
+        python3 -m http.server 3000
+    </div>
+    <p>Frontend will run on: <a href="http://localhost:3000">http://localhost:3000</a></p>
+    
+    <h2>Features</h2>
+    <ul>
+        <li>✨ Create and manage notes</li>
+        <li>⏰ Set time-based reminders</li>
+        <li>🔔 Real-time notifications</li>
+        <li>🔍 Search functionality</li>
+        <li>📱 Responsive design</li>
+    </ul>
+    
+    <h2>Troubleshooting</h2>
+    <ul>
+        <li><strong>Port 8080 in use:</strong> Stop other services or change port in application.properties</li>
+        <li><strong>Port 3000 in use:</strong> Use different port: <code>python3 -m http.server 3001</code></li>
+        <li><strong>CORS errors:</strong> Make sure backend is running on port 8080</li>
+        <li><strong>No notifications:</strong> Grant browser notification permissions</li>
+    </ul>
+    
+    <h2>Stopping the Application</h2>
+    <div class="code">
+        ./stop.sh
+    </div>
+    
+    <h2>Database Access</h2>
+    <p>H2 Console: <a href="http://localhost:8080/h2-console">http://localhost:8080/h2-console</a></p>
+    <ul>
+        <li>JDBC URL: jdbc:h2:mem:notekeeper</li>
+        <li>Username: sa</li>
+        <li>Password: password</li>
+    </ul>
+</body>
+</html>

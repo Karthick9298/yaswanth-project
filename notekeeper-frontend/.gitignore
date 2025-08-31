@@ -1,0 +1,19 @@
+# Process ID files
+*.pid
+.backend.pid
+.frontend.pid
+
+# Log files
+*.log
+frontend.log
+
+# Browser cache
+.cache/
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE files
+.vscode/
+.idea/

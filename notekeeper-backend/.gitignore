@@ -1,0 +1,38 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE files
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.properties
+
+# Spring Boot
+spring-boot-maven-plugin/
+
+# Database files
+*.db
+*.sqlite
+*.h2.db
+
+# Log files
+*.log
+backend.log
+
+# Process ID files
+*.pid
